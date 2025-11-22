@@ -1,0 +1,610 @@
+body {
+    background-color: #eceff1
+}
+
+/*nav bar*/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    background-color: #431A97;
+    color: white;
+    padding-left: 100px;
+
+}
+
+.anchor a {
+    text-decoration: none;
+    color: grey;
+    margin-left: 40px;
+    font-size: 25px;
+}
+
+.anchor {
+    padding-top: 25px;
+}
+
+.image img {
+    margin: 20px;
+}
+
+.navbar h1 {
+    font-family: "Inter", sans-serif;
+}
+
+@media(max-width:767px) {
+    .navbar {
+        gap: 20px;
+        padding-left: 30px;
+    }
+
+    .anchor a {
+        margin-left: 20px;
+        font-size: 15px;
+    }
+
+    .navbar h1 {
+        font-size: 20px;
+    }
+
+    .image img {
+        margin-left: 10px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .navbar {
+        gap: 30px;
+    }
+
+    .anchor a {
+        font-size: 20px;
+    }
+
+    .navbar h1 {
+        font-size: 20px;
+    }
+}
+
+#themelist {
+    background-color: white;
+    color: black;
+    width: 250px;
+    height: auto;
+    font-size: 20px;
+    padding: 10px;
+    margin-top: 30px;
+    display: none;
+    position: absolute;
+}
+
+.theme-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* Show dropdown on hover */
+.theme-wrapper:hover #themelist {
+    display: block;
+}
+
+#templatelist {
+    background-color: white;
+    color: black;
+    width: 250px;
+    height: auto;
+    font-size: 20px;
+    padding: 10px;
+    margin-top: 30px;
+    display: none;
+    position: absolute;
+}
+
+/*first page of home or index page*/
+.firstpage {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.firstleft button {
+    text-align: center;
+    background-color: #431A97;
+    box-shadow: 5px 3px 5px skyblue;
+    border-radius: 20px;
+    height: 30px;
+    color: white;
+    padding: 10px;
+    margin-left:40px;
+}
+
+.firstleft button:hover {
+    transform: scale(1.1, 1.1);
+}
+.firstleft{
+    margin-left:100px;
+    margin-top:50px;
+}
+.firstleft h1,p{
+    text-align: center;
+}
+.firstleft h1{
+    font-size:3rem;
+    margin-top:20px;
+}
+.firstleft p{
+    font-size:20px;
+}
+.effect{
+   background: linear-gradient(to right, #4c13be, violet);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.firstimage{
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    margin-top:30px;
+}
+.firstimage img{
+    border-radius:20px;}
+    .under{
+      position:absolute;
+ left:600px; 
+ z-index:10;  
+    }
+.over{
+position:absolute;
+left:900px;
+}
+.unders{
+      position:absolute;
+ left:700px; 
+ z-index:10; 
+ top:300px; 
+    }
+.overs{
+position:absolute;
+left:800px;
+top:550px;
+}
+.firstimage img:hover{
+    transform:scale(1.1,1.1)
+}
+.box{
+    display:flex;
+    flex-direction:row;
+    width:500px;
+    height:70px;
+    background-color: white;
+    padding:10px;
+    font-size: 15px;
+    color:grey;
+    border-radius:10px;
+    border:1px solid black;
+}
+.box button{
+    background-color: green;
+    color:white;
+    border:none;
+    border-radius:10px;
+    margin-top:20px;
+}
+.space{
+    margin-top:50px;
+    height:100px;
+}
+@media(max-width:767px){
+    .firstpage{
+        display:flex;
+        flex-direction:column;
+    }
+    .under{
+      position:absolute;
+ left:100px; 
+ z-index:10;  
+    }
+.over{
+position:absolute;
+left:300px;
+}
+.unders{
+      position:absolute;
+ left:100px; 
+ z-index:10; 
+ top:1050px; 
+    }
+.overs{
+position:absolute;
+left:200px;
+top:1300px;
+}
+}
+@media(min-width:767px) and (max-width:1024px){
+.firstpage{
+        display:flex;
+        flex-direction:column;
+        margin-left:100px;
+    }
+    .under{
+      position:absolute;
+ left:200px; 
+ z-index:10;  
+    }
+.over{
+position:absolute;
+left:400px;
+}
+.unders{
+      position:absolute;
+ left:250px; 
+ z-index:10; 
+ top:1050px; 
+    }
+.overs{
+position:absolute;
+left:400px;
+top:1300px;
+}
+.box{
+    margin-left:100px;
+}
+.space{
+    margin-left:100px;
+}
+}
+/* browse by catogory*/
+.head{
+    background:linear-gradient(to right,blue,rgb(218, 89, 218));
+    text-align:center;
+    color:white;
+    width:350px;
+    height:50px;
+    font-size:25px;
+    border:none;
+    border-radius:10px;
+    margin-left:500px;
+    margin-top:130px;
+}
+.heading{
+    text-align:center;
+    margin-top:50px;
+}
+.tempgallery{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    margin:100px;
+    gap:30px;
+}
+.temp{
+    border:1px solid black;
+    border-radius:10px;
+    width:250px;
+    height:170px;
+    text-align:center;
+    background-color: white;
+    line-height:15px;
+    box-shadow:1px 3px 5px rgb(158, 155, 155);
+}
+.temp:hover{
+    transform:scale(1.1);
+    border:2px solid green;
+    box-shadow:none;
+}
+@media(max-width:767px){
+    .tempgallery{
+      grid-template-columns: repeat(2,1fr);  
+    }
+    .browse{
+        margin-top:600px;
+    }
+    .head{
+        margin-left:250px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+.tempgallery{
+      grid-template-columns: repeat(3,1fr);  
+    }
+    .browse{
+        margin-top:600px;
+    }
+    .head{
+        margin-left:350px;
+    }
+}
+/*word press theme page*/
+.green{
+    background-color: green;
+    color:white;
+    margin-left:1000px;
+    height:50px;
+    font-size:20px;
+    padding:10px;
+    border-radius:20px;
+    border:none;
+}
+.marketgallery{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+.market{
+    width:350px;
+    height:450px;
+    border:1px solid grey;
+    box-shadow:1px 2px 3px grey;
+    border-radius:20px; 
+    background-color:white;
+    text-align:center;
+    margin-left:50px;
+    margin-top:50px;
+    line-height:5px;
+}
+.market img{
+    border-radius:20px;
+    height:250px;
+}
+.one img{
+    height:20px;
+    width:150px;
+    margin-top:-30px;
+}
+.down{
+    display:flex;
+    flex-direction:row;
+    gap:10px;
+    
+}
+.down button{
+    height:30px;
+    margin-top:30px;
+}
+.down img{
+    height:30px;
+    margin-top:30px;
+}
+.market img:hover{
+    transform:scale(1.1);
+}
+@media(max-width:767px){
+  .marketgallery{
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    gap:10px;
+    margin-left:100px;
+}  
+}
+@media(min-width:767px) and (max-width:1024px){
+    .marketgallery{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:10px;
+}
+}
+/*trending collection*/
+.trends{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    margin:100px;
+position:absolute;
+}
+#trendy img{
+width:300px;
+}
+#tren{
+    background-color:white;
+    display:none;
+    position:relative;
+}
+#ttrendy img{
+width:300px;
+}
+#ttren{
+    background-color:white;
+    display:none;
+    position:relative;
+}
+#trndy img{
+width:300px;
+}
+#trn{
+    background-color:white;
+    display:none;
+    position:relative;
+}
+@media(max-width:767px){
+    .trends{
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+        gap:30px;
+        margin-left:200px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .trends{
+        gap:30px;
+        margin-left:20px;
+    }
+}
+/*linear box*/
+.linear{
+    background:linear-gradient(to right,blue,violet);
+    margin-top:450px;
+    color:white;
+    padding:10px;
+}
+.rowdetails{
+    display:flex;
+    flex-direction:row;
+    gap:80px;
+    margin-left:100px;
+    line-height:20px;
+}
+.rowdet{
+    font-size:1.5rem;
+}
+.rowdet h1{
+text-align:center;
+}
+@media(max-width:767px){
+    .linear{
+        margin-top:1000px;
+    }
+    .rowdet{
+        font-size:15px;
+    }
+    .rowdetails{
+        gap:30px;
+        margin-left:50px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .rowdetails{
+        gap:50px;
+        margin-left:50px;
+    }
+    .rowdet{
+        font-size:20px;
+    }
+}
+/*best seller page*/
+.button{
+    margin-left:450px;
+}
+.button button{
+    width:200px;
+    border-radius:20px;
+    height:40px;
+    font-size:20px;
+}
+#marketgallery{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+#market2gallery{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+@media(max-width:767px){
+  #marketgallery{
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    gap:10px;
+}
+#market2gallery{
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    gap:10px;
+}  
+}
+/*why choose our market place*/
+.choose{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    margin:100px;
+    background-color:white;
+    padding:30px;
+}
+.choice{
+    width:300px;
+    text-align:center;
+    background-color:white;
+    border:none;
+    border-radius:20px;
+    box-shadow:2px 3px 4px grey;
+}
+@media(max-width:767px){
+    .choose{
+       grid-template-columns: repeat(1,1fr); 
+       padding-left:100px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .choose{
+    grid-template-columns: repeat(2,1fr);
+}}
+/*stay updated*/
+.update{
+    background-color: #1a0446;
+    color:white;
+    line-height:20px;
+    padding:10px;
+    font-size:1.5rem;
+}
+.sun{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+}
+.sun label{
+    width:500px;
+    background-color:#6745ac;
+    border:white;
+margin-left:300px;
+}
+.sun button{
+    width:150px;
+    background-color: green;
+    color:white;
+    height:30px;
+    border-radius:20px;
+}
+/*what our customer say?*/
+.customergallery{
+    display:flex;
+    flex-direction:row;
+gap:100px;
+margin:70px;}
+.customer{
+    border:1px solid grey;
+    box-shadow:2px 4px 6px grey;
+    width:300px;
+    background-color:white;
+padding:10px;
+border-radius:20px;
+}
+@media(max-width:767px){
+    .customergallery{
+    flex-direction:column;
+    gap:30px;
+    margin-left:180px;
+}}
+@media(min-width:767px) and (max-width:1024px){
+    .customergallery{
+        gap:30px;
+            }
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:150px;
+    padding-left:100px;
+        color:white;
+    padding-top:50px;
+    line-height:20px;
+}
+.last{
+background-color: #431A97;
+}
+.footer{
+    color:white;
+    padding-bottom:10px;
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:70px;
+    }
+}
+@media(max-width:767px){
+    .lastpage{
+        display:grid;
+        grid-template-columns: repeat(2,1fr);
+        gap:30px;
+    }
+}

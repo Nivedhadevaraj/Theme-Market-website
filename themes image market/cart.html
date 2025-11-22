@@ -1,0 +1,206 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Cart page</title>
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <h1>Thememarket</h1>
+        <div class="anchor">
+            <a href="index.html">Home</a>
+
+            <div class="theme-wrapper">
+                <a href="themes.html" id="theme">Themes</a>
+                <div id="themelist">
+                    <ul>
+                        <li>Business theme</li>
+                        <li>Portfolio theme</li>
+                        <li>Blog theme</li>
+                        <li>E-Commerce theme</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="theme-wrapper">
+                <a href="template.html" id="template">Template</a>
+                <div id="templatelist">
+                    <ul>
+                        <li>HTML Template</li>
+                        <li>Landing page Template</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="image">
+            <img src="images/signin.PNG">
+            <a href=" "><img src="images/cart.PNG"></a>
+        </div>
+    </section>
+    <script>
+        let themedata = document.getElementById("theme");
+        let themelists = document.getElementById("themelist");
+        themedata.addEventListener("mouseover", () => {
+            themelists.style.display = "block";
+        });
+        themedata.addEventListener("mouseout", () => {
+            themelists.style.display = "none";
+        });
+
+        let templatedata = document.getElementById("template");
+        let templatelists = document.getElementById("templatelist");
+        templatedata.addEventListener("mouseover", () => {
+            templatelists.style.display = "block";
+        });
+        templatedata.addEventListener("mouseout", () => {
+            templatelists.style.display = "none";
+        });
+        // let form=document.getElementById("alert");
+        // let formimg=document.getElementById("signinform");
+        // form.addEventListener("click",()=>{
+        //     formimg.style.display = formimg.style.display === "block" ? "none" : "block";
+        // });
+    </script>
+    <!--next page-->
+    <section class="images">
+        <img src="images/about image.jpg">
+    </section>
+    <h1 class="bold">
+        We'd love to hear from you
+    </h1>
+    <div class="box">
+        <img src="images/search.PNG">
+        <p>Search for word press,E-Commerce...</p>
+        <button>Search</button>
+    </div>
+    <h1 class="broad">Shopping cart</h1>
+    <!--cart details page-->
+    <section class="cartpage">
+        <section class="leftcart">
+            <section class="cartbutton">
+                <button class="green" onclick="window.location.href='themes.html'">Contiue shopping</button>
+                <button>Empty cart</button>
+            </section>
+            <section class="details">
+                <img src="images/cart1.png" width="100">
+                <div class="text">
+                    <h2>Word press theme</h2>
+                    <h3>License:<u>Regular license</u></h3>
+                </div>
+                <div class="increase">
+                    <button onclick="changeCount(this, -1)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="changeCount(this, 1)">+</button>
+                </div>
+                <p>$ 99</p>
+                <p>*</p>
+            </section>
+
+            <section class="details">
+
+                <img src="images/cart1.png" width="100">
+                <div class="text">
+                    <h2>Restaurant Template</h2>
+                    <h3>License:<u>Regular license</u></h3>
+                </div>
+                <div class="increase">
+                    <button onclick="changeCount(this, -1)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="changeCount(this, 1)">+</button>
+                </div>
+                <p>$ 12</p>
+                <p>*</p>
+            </section>
+            <section class="details">
+                <img src="images/cart1.png" width="100">
+                <div class="text">
+                    <h2>Avada web builder</h2>
+                    <h3>License:<u>Regular license</u></h3>
+                </div>
+                <div class="increase">
+                    <button onclick="changeCount(this, -1)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="changeCount(this, 1)">+</button>
+                </div>
+                <p>$ 12</p>
+                <p>*</p>
+            </section>
+            <section class="details">
+                <img src="images/cart1.png" width="100">
+                <div class="text">
+                    <h2>Cretaive studio Agency</h2>
+                    <h3>License:<u>Regular license</u></h3>
+                </div>
+                <div class="increase">
+                    <button onclick="changeCount(this, -1)">-</button>
+                    <span class="count">1</span>
+                    <button onclick="changeCount(this, 1)">+</button>
+                </div>
+                <p>$ 15</p>
+                <p>*</p>
+            </section>
+        </section>
+        <section class="rightcart">
+            <button class="greens">Checkout</button>
+        </section>
+    </section>
+    <script>
+        function changeCount(button, value) {
+            const parent = button.closest(".increase");
+            const countSpan = parent.querySelector(".count");
+            let count = parseInt(countSpan.innerText);
+            count += value;
+            if (count < 1) count = 1;
+            countSpan.innerText = count;
+        }
+    </script>
+    <!--Last page -->
+    <section class="last">
+        <div class="lastpage">
+            <div class="onerow">
+                <h1>Theme MArket</h1>
+                <p>All items</p>
+                <p>Wordpress themes</p>
+                <p>HTML Templates</p>
+                <p>UI Templates</p>
+                <p>Plugins</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Company</u></h3>
+                <p>About</p>
+                <p>Career</p>
+                <p>Contact</p>
+                <p>Press</p>
+                <p>Blog</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Support</u></h3>
+                <p>Help center</p>
+                <p>Documentation</p>
+                <p>Forums</p>
+                <p>Contact support</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Legal</u></h3>
+                <p>Terms of service</p>
+                <p>Privacy Policy</p>
+                <p>Licence agreement</p><br>
+                <img src="images/icons.PNG">
+            </div>
+            </div>
+            <hr>
+            <div class="footer">
+                <p>@ 2025 Themes market | All </p>
+            </div>
+    </section>
+</body>
+
+</html>

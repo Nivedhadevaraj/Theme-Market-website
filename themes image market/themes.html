@@ -1,0 +1,384 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Theme page</title>
+    <link rel="stylesheet" href="css/themes.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <h1>Thememarket</h1>
+        <div class="anchor">
+            <a href="index.html">Home</a>
+
+            <div class="theme-wrapper">
+                <a href="" id="theme">Themes</a>
+                <div id="themelist">
+                    <ul>
+                        <li>Business theme</li>
+                        <li>Portfolio theme</li>
+                        <li>Blog theme</li>
+                        <li>E-Commerce theme</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="theme-wrapper">
+                <a href="template.html" id="template">Template</a>
+                <div id="templatelist">
+                    <ul>
+                        <li>HTML Template</li>
+                        <li>Landing page Template</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="image">
+            <img id="alert"src="images/signin.PNG" >
+            <a href="cart.html"><img src="images/cart.PNG"></a>
+        </div>
+    </section>
+    <!-- <img id="signinform" src="images/form.PNG"width="1300"> -->
+    <script>
+        let themedata = document.getElementById("theme");
+        let themelists = document.getElementById("themelist");
+        themedata.addEventListener("mouseover", () => {
+            themelists.style.display = "block";
+        });
+        themedata.addEventListener("mouseout", () => {
+            themelists.style.display = "none";
+        });
+
+        let templatedata = document.getElementById("template");
+        let templatelists = document.getElementById("templatelist");
+        templatedata.addEventListener("mouseover", () => {
+            templatelists.style.display = "block";
+        });
+        templatedata.addEventListener("mouseout", () => {
+            templatelists.style.display = "none";
+        });
+// let form=document.getElementById("alert");
+// let formimg=document.getElementById("signinform");
+// form.addEventListener("click",()=>{
+//     formimg.style.display = formimg.style.display === "block" ? "none" : "block";
+// });
+</script>
+    <!--firstpage-->
+    <section class="firstpage">
+        <div class="firstleft">
+            <h1><span style="color:blueviolet">Wordpress Theme</span></h1>
+            <p>Disconer premium wordpress theme crafted by top designers and developers.Each theme is carefullt reviewed
+                for quality,Performance and design excellence.</p>
+            <div class="box">
+                <img src="images/search.PNG">
+                <p>Search for word press,E-Commerce...</p>
+                <button>Search</button>
+            </div>
+        </div>
+        <div class="firstright">
+            <img src="images/crab theme.jpg" width="500">
+        </div>
+    </section>
+    <!--main page-->
+    <section class="mainpage">
+        <hr>
+        <p class="heading"><b>Website Templates compatible with<br>Woocommerce sorted by best sellers.</b></p>
+        <div class="iconbutton">
+            <div class="clicked">
+                <button id="click">Best seller <img src="images/downarrow.PNG"></button>
+                <div id="sellerlist">
+                    <ul>
+                        <li>Most popular</li>
+                        <li>Newest First</li>
+                        <li>Price:Low to high</li>
+                        <li>Price:High to Low</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="swipebutton">
+                <button id="fclick"><img src="images/icon1.PNG"></button>
+                <button id="lclick"><img src="images/icon2.PNG"></button>
+            </div>
+        </div>
+
+        <script>
+            let clickbut = document.getElementById("click");
+            let list = document.getElementById("sellerlist");
+            clickbut.addEventListener("click", () => {
+                list.style.display = (list.style.display === "none") ? "block" : "none";
+
+            });
+        </script>
+        <!--sub main page-->
+        <section class="submain">
+            <div class="leftsub">
+                <h2>Filters</h2>
+                <button id="cat">Catogory <img src="images/downarrow.PNG"></button><br>
+                <div id="catlist">
+                    <input type="radio">Business<br>
+                    <input type="radio">Portfolio<br>
+                    <input type="radio">Blog<br>
+                    <input type="radio">E-Commerce<br>
+                    <input type="radio">Landing Page
+                </div>
+                <button id="priz">Price <img src="images/downarrow.PNG"></button><br>
+                 <div id="prizlist">
+                    <input type="radio">Rs 0-1000<br>
+                    <input type="radio">Rs 1000 - 1500<br>
+                    <input type="radio">Rs 1500 - 3000<br>
+                    <input type="radio">Rs 3000 - 3800<br>
+                    <input type="radio">Rs 4000 above
+                 </div>
+                <button id="rat">Rating <img src="images/downarrow.PNG"></button><br>
+                <div id="ratlist">
+                   <input type="radio">5 star<br>
+                    <input type="radio">3 star +<br>
+                    <input type="radio">4 star + 
+                    </div>
+                <button id="feat">Features <img src="images/downarrow.PNG"></button><br>
+                 <div id="featlist">
+                    <input type="radio">Responsive design<br>
+                    <input type="radio">One page<br>
+                    <input type="radio">Dark mode<br>
+                    <input type="radio">Page builder<br>
+                    <input type="radio">Woo Commerce
+                 </div>
+                <button id="comp">Compatibility <img src="images/downarrow.PNG"></button>
+                <div id="complist">
+                    <input type="radio">Wordpress 6.0+<br>
+                    <input type="radio">Wordpress 5.8+<br>
+                    <input type="radio">Gutenberg<br>
+                    <input type="radio">Classic Editor
+                 </div>
+            </div>
+            <section id="rightsub">
+                <section class="wordpress">
+                    <section class="marketgallery">
+                        <div class="market">
+                            <img src="images/market1.png" width="350">
+                            <h2>Flatsome-Multipurpose</h2>
+                            <p>By UX Themes</p>
+                            <hr>
+                            <div class="down">
+                                <div class="one">
+                                    <p>$99</p>
+                                    <img src="images/star.PNG">
+                                    <p span style="color:grey">205 sales</p>
+                                </div>
+                                <img src="images/cart.PNG" width="50">
+                                <button>Preview</button>
+                            </div>
+                        </div>
+                        <div class="market">
+                            <img src="images/market2.png" width="350">
+                            <h2>Restaurant website</h2>
+                            <p>By UX Themes</p>
+                            <hr>
+                            <div class="down">
+                                <div class="one">
+                                    <p>$12</p>
+                                    <img src="images/star.PNG">
+                                    <p span style="color:grey">205 sales</p>
+                                </div>
+                                <img src="images/cart.PNG" width="50">
+                                <button>Preview</button>
+                            </div>
+                        </div>
+                        <div class="market">
+                            <img src="images/market3.png" width="350">
+                            <h2>Acada-website builder for</h2>
+                            <p>By UX Theme fusion</p>
+                            <hr>
+                            <div class="down">
+                                <div class="one">
+                                    <p>$12</p>
+                                    <img src="images/star.PNG">
+                                    <p span style="color:grey">205 sales</p>
+                                </div>
+                                <img src="images/cart.PNG" width="50">
+                                <button>Preview</button>
+                            </div>
+                        </div>
+                        <div class="market">
+                            <img src="images/market4.jpg" width="350">
+                            <h2>Salient E-commerce multipurpose</h2>
+                            <p>By UX Themes</p>
+                            <hr>
+                            <div class="down">
+                                <div class="one">
+                                    <p>$12</p>
+                                    <img src="images/star.PNG">
+                                    <p span style="color:grey">205 sales</p>
+                                </div>
+                                <img src="images/cart.PNG" width="50">
+                                <button>Preview</button>
+                            </div>
+                        </div>
+                        <div class="market">
+                            <img src="images/market5.jpg" width="350">
+                            <h2>Uncode - portfolio</h2>
+                            <p>By UX Themes</p>
+                            <hr>
+                            <div class="down">
+                                <div class="one">
+                                    <p>$12</p>
+                                    <img src="images/star.PNG">
+                                    <p span style="color:grey">205 sales</p>
+                                </div>
+                                <img src="images/cart.PNG" width="50">
+                                <button>Preview</button>
+                            </div>
+                        </div>
+                        <div class="market">
+                            <img src="images/market6.png" width="350">
+                            <h2>Porto HTML code</h2>
+                            <p>By P-Themes</p>
+                            <hr>
+                            <div class="down">
+                                <div class="one">
+                                    <p>$12</p>
+                                    <img src="images/star.PNG">
+                                    <p span style="color:grey">205 sales</p>
+                                </div>
+                                <img src="images/cart.PNG" width="50">
+                                <button>Preview</button>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </section><br><br>
+    <script>
+        // for catagory
+        let catagory = document.getElementById("cat");
+        let clist = document.getElementById("catlist");
+        catagory.addEventListener("mouseover", () => {
+            clist.style.display = "block";
+        });
+        catagory.addEventListener("mouseleave", () => {
+            clist.style.display = "none";
+        });
+        //for pricing
+        let pricing = document.getElementById("priz");
+        let plist = document.getElementById("prizlist");
+        pricing.addEventListener("mouseover", () => {
+            plist.style.display = "block";
+        });
+        pricing.addEventListener("mouseleave", () => {
+            plist.style.display = "none";
+        });
+        //for rating
+        let rating = document.getElementById("rat");
+        let rlist = document.getElementById("ratlist");
+        rating.addEventListener("mouseover", () => {
+            rlist.style.display = "block";
+        });
+        rating.addEventListener("mouseleave", () => {
+            rlist.style.display = "none";
+        });
+        //for features
+        let features = document.getElementById("feat");
+        let flist = document.getElementById("featlist");
+        features.addEventListener("mouseover", () => {
+            flist.style.display = "block";
+        });
+        features.addEventListener("mouseleave", () => {
+            flist.style.display = "none";
+        });
+        //for compatibility
+        let compatibility = document.getElementById("comp");
+        let colist = document.getElementById("complist");
+        compatibility.addEventListener("mouseover", () => {
+            colist.style.display = "block";
+        });
+        compatibility.addEventListener("mouseleave", () => {
+            colist.style.display = "none";
+        });
+    </script>
+ <!--stay updated-->
+    <section class="update">
+        <h1 class="heading">Stay updated</h1>
+        <p class="heading">Get the latest themes ,exclusive deals and designs inspiration</p>
+        <p class="heading">delivered to your inbox weeky.</p>
+        <div class="sun">
+            <label for="mail"></label>
+            <button>Subscribe</button>
+        </div>
+        <p class="heading">By subscribing , you agree to our privacy policyand consent to receive updates</p>
+    </section>
+    <!--waht our customer say?..-->
+    <section class="customersay">
+        <button class="head">What our customer say?</button>
+        <h1 class="heading">Join thousands of satisfied customer</h1>
+        <section class="customergallery">
+            <div class="customer">
+                <img src="images/sarah.PNG"><br>
+                <img src="images/star.PNG">
+                <p>The quality of themes on this marketplace is outstanding.I've built over 20 client sites using
+                    templates from here and tehy never disappointed.</p>
+            </div>
+            <div class="customer">
+                <img src="images/michael.PNG"><br>
+                <img src="images/star.PNG">
+                <p>As an agency,we rely on high quality templates to deliver projects quickly.The variety and quality
+                    here are unmatched in the industry,</p>
+            </div>
+            <div class="customer">
+                <img src="images/emily.PNG"><br>
+                <img src="images/star.PNG">
+                <p>I love how easy it is easy to customise these themes.The documentation is excellentand the support
+                    from author is fantastic.</p>
+            </div>
+        </section>
+    </section>
+    <!--Last page -->
+    <section class="last">
+        <div class="lastpage">
+            <div class="onerow">
+                <h1>Theme MArket</h1>
+                <p>All items</p>
+                <p>Wordpress themes</p>
+                <p>HTML Templates</p>
+                <p>UI Templates</p>
+                <p>Plugins</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Company</u></h3>
+                <p>About</p>
+                <p>Career</p>
+                <p>Contact</p>
+                <p>Press</p>
+                <p>Blog</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Support</u></h3>
+                <p>Help center</p>
+                <p>Documentation</p>
+                <p>Forums</p>
+                <p>Contact support</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Legal</u></h3>
+                <p>Terms of service</p>
+                <p>Privacy Policy</p>
+                <p>Licence agreement</p><br>
+                <img src="images/icons.PNG">
+            </div>
+            </div>
+            <hr>
+            <div class="footer">
+                <p>@ 2025 Themes market | All </p>
+            </div>
+    </section>
+
+</body>
+
+</html>

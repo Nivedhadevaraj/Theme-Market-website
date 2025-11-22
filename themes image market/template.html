@@ -1,0 +1,409 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>template page</title>
+    <link rel="stylesheet" href="css/template.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <h1>Thememarket</h1>
+        <div class="anchor">
+            <a href="index.html">Home</a>
+
+            <div class="theme-wrapper">
+                <a href="themes.html" id="theme">Themes</a>
+                <div id="themelist">
+                    <ul>
+                        <li>Business theme</li>
+                        <li>Portfolio theme</li>
+                        <li>Blog theme</li>
+                        <li>E-Commerce theme</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="theme-wrapper">
+                <a href="template.html" id="template">Template</a>
+                <div id="templatelist">
+                    <ul>
+                        <li>HTML Template</li>
+                        <li>Landing page Template</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="image">
+            <img id="alert"src="images/signin.PNG" >
+            <a href="cart.html"><img src="images/cart.PNG"></a>
+        </div>
+    </section>
+    <!-- <img id="signinform" src="images/form.PNG"width="1300"> -->
+    <script>
+        let themedata = document.getElementById("theme");
+        let themelists = document.getElementById("themelist");
+        themedata.addEventListener("mouseover", () => {
+            themelists.style.display = "block";
+        });
+        themedata.addEventListener("mouseout", () => {
+            themelists.style.display = "none";
+        });
+
+        let templatedata = document.getElementById("template");
+        let templatelists = document.getElementById("templatelist");
+        templatedata.addEventListener("mouseover", () => {
+            templatelists.style.display = "block";
+        });
+        templatedata.addEventListener("mouseout", () => {
+            templatelists.style.display = "none";
+        });
+let form=document.getElementById("alert");
+let formimg=document.getElementById("signinform");
+form.addEventListener("click",()=>{
+    formimg.style.display = formimg.style.display === "block" ? "none" : "block";
+});
+</script>
+    <!--firstpage-->
+    <section class="firstpage">
+        <div class="firstleft">
+            <h1><span style="color:blueviolet">Templates & UI kits</span></h1>
+            <p>Browse our collection of premium HTML templates,landing pages,and ui kits.Built with modern frame work
+                and ready to customise for your next project</p>
+            <div class="box">
+                <img src="images/search.PNG">
+                <p>Search for word press,E-Commerce...</p>
+                <button>Search</button>
+            </div>
+        </div>
+        <div class="firstright">
+            <img src="images/sideimage.PNG" width="600">
+        </div>
+    </section>
+    <!--save on UI Templates-->
+    <hr><br>
+    <h1 class="heading">Save on UI Templates</h1>
+    <section class="marketgallery">
+        <div class="market">
+            <img src="images/market1.png" width="350">
+            <h2>Flatsome-Multipurpose</h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$99</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/market2.png" width="350">
+            <h2>Horizon-Modern landing page </h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/asmin.jpg" width="350">
+            <h2>Adminpro-dashboard UI kit</h2>
+            <p>By UX Theme fusion</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+    </section>
+    <br><br>
+    <h1 class="heading">Weekly best sellers</h1>
+    <section class="marketgallery">
+        <div class="market">
+            <img src="images/chocy.png" width="350">
+            <h2>Flatsome - multipurpose</h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/crab theme.jpg" width="350">
+            <h2>Food Delivery website</h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/market6.png" width="350">
+            <h2>Adminpro-UI dashboard kit</h2>
+            <p>By P-Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+
+        <div class="market">
+            <img src="images/market1.png" width="350">
+            <h2>Flatsome-Multipurpose</h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$99</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/market2.png" width="350">
+            <h2>Horizon-Modern landing page </h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/asmin.jpg" width="350">
+            <h2>Adminpro-dashboard UI kit</h2>
+            <p>By UX Theme fusion</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+
+    </section>
+    <br>
+    <h1 class="heading">Top sellers</h1>
+    <section class="marketgallery">
+        <div class="market">
+            <img src="images/market1.png" width="350">
+            <h2>Flatsome-Multipurpose</h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$99</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/crab theme.jpg" width="350">
+            <h2>Food delivery website </h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/asmin.jpg" width="350">
+            <h2>Adminpro-dashboard UI kit</h2>
+            <p>By UX Theme fusion</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+    </section>
+    <br>
+    <h1 class="heading">Top clean Items</h1>
+    <section class="marketgallery">
+        <div class="market">
+            <img src="images/market1.png" width="350">
+            <h2>Flatsome-Multipurpose</h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$99</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/market2.png" width="350">
+            <h2>Horizon-Modern landing page </h2>
+            <p>By UX Themes</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+        <div class="market">
+            <img src="images/asmin.jpg" width="350">
+            <h2>Adminpro-dashboard UI kit</h2>
+            <p>By UX Theme fusion</p>
+            <hr>
+            <div class="down">
+                <div class="one">
+                    <p>$12</p>
+                    <img src="images/star.PNG">
+                    <p span style="color:grey">205 sales</p>
+                </div>
+                <img src="images/cart.PNG" width="50">
+                <button>Preview</button>
+            </div>
+        </div>
+    </section>
+<!--stay updated-->
+   <br><br> <section class="update">
+        <h1 class="heading">Stay updated</h1>
+        <p class="heading">Get the latest themes ,exclusive deals and designs inspiration</p>
+        <p class="heading">delivered to your inbox weeky.</p>
+        <div class="sun">
+            <label for="mail"></label>
+            <button>Subscribe</button>
+        </div>
+        <p class="heading">By subscribing , you agree to our privacy policyand consent to receive updates</p>
+    </section>
+    <!--waht our customer say?..-->
+    <section class="customersay">
+        <button class="head">What our customer say?</button>
+        <h1 class="heading">Join thousands of satisfied customer</h1>
+        <section class="customergallery">
+            <div class="customer">
+                <img src="images/sarah.PNG"><br>
+                <img src="images/star.PNG">
+                <p>The quality of themes on this marketplace is outstanding.I've built over 20 client sites using
+                    templates from here and tehy never disappointed.</p>
+            </div>
+            <div class="customer">
+                <img src="images/michael.PNG"><br>
+                <img src="images/star.PNG">
+                <p>As an agency,we rely on high quality templates to deliver projects quickly.The variety and quality
+                    here are unmatched in the industry,</p>
+            </div>
+            <div class="customer">
+                <img src="images/emily.PNG"><br>
+                <img src="images/star.PNG">
+                <p>I love how easy it is easy to customise these themes.The documentation is excellentand the support
+                    from author is fantastic.</p>
+            </div>
+        </section>
+    </section>
+    <!--Last page -->
+    <section class="last">
+        <div class="lastpage">
+            <div class="onerow">
+                <h1>Theme MArket</h1>
+                <p>All items</p>
+                <p>Wordpress themes</p>
+                <p>HTML Templates</p>
+                <p>UI Templates</p>
+                <p>Plugins</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Company</u></h3>
+                <p>About</p>
+                <p>Career</p>
+                <p>Contact</p>
+                <p>Press</p>
+                <p>Blog</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Support</u></h3>
+                <p>Help center</p>
+                <p>Documentation</p>
+                <p>Forums</p>
+                <p>Contact support</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Legal</u></h3>
+                <p>Terms of service</p>
+                <p>Privacy Policy</p>
+                <p>Licence agreement</p><br>
+                <img src="images/icons.PNG">
+            </div>
+            </div>
+            <hr>
+            <div class="footer">
+                <p>@ 2025 Themes market | All </p>
+            </div>
+    </section>
+</body>
+</html>

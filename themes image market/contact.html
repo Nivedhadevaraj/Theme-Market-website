@@ -1,0 +1,188 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Contact page</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <h1>Thememarket</h1>
+        <div class="anchor">
+            <a href="index.html">Home</a>
+
+            <div class="theme-wrapper">
+                <a href="themes.html" id="theme">Themes</a>
+                <div id="themelist">
+                    <ul>
+                        <li>Business theme</li>
+                        <li>Portfolio theme</li>
+                        <li>Blog theme</li>
+                        <li>E-Commerce theme</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="theme-wrapper">
+                <a href="template.html" id="template">Template</a>
+                <div id="templatelist">
+                    <ul>
+                        <li>HTML Template</li>
+                        <li>Landing page Template</li>
+                        <li>UI Kits</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="image">
+            <img id="alert"src="images/signin.PNG" >
+            <a href="cart.html"><img src="images/cart.PNG"></a>
+        </div>
+    </section>
+    <img id="signinform" src="images/form.PNG"width="1300">
+    <script>
+        let themedata = document.getElementById("theme");
+        let themelists = document.getElementById("themelist");
+        themedata.addEventListener("mouseover", () => {
+            themelists.style.display = "block";
+        });
+        themedata.addEventListener("mouseout", () => {
+            themelists.style.display = "none";
+        });
+
+        let templatedata = document.getElementById("template");
+        let templatelists = document.getElementById("templatelist");
+        templatedata.addEventListener("mouseover", () => {
+            templatelists.style.display = "block";
+        });
+        templatedata.addEventListener("mouseout", () => {
+            templatelists.style.display = "none";
+        });
+let form=document.getElementById("alert");
+let formimg=document.getElementById("signinform");
+form.addEventListener("click",()=>{
+    formimg.style.display = formimg.style.display === "block" ? "none" : "block";
+});
+</script>
+    <!--next page-->
+    <section class="images">
+        <img src="images/about image.jpg">
+    </section>
+    <h1 class="bold">
+        We'd love to hear from you
+    </h1>
+    <div class="box">
+        <img src="images/search.PNG">
+        <p>Search for word press,E-Commerce...</p>
+        <button>Search</button>
+    </div>
+    <!--Get in touch-->
+    <section class="touch">
+        <h1 class="heading">Get in Touch</h1>
+        <p class="heading">Have questions or need assistance? We're here to help.Reach out to us through any <br>of the
+            following channels.</p>
+    </section>
+    <section class="gallery">
+        <div class="ui">
+            <img src="images/touch1.PNG">
+            <p><b>E-MAil Us</b></p>
+            <p>Our team is here to help</p>
+            <p>Support@marketplace.com</p>
+        </div>
+        <div class="ui">
+            <img src="images/touch2.PNG">
+            <p><b>Call Us</b></p>
+            <p>Mon-Fri:from 9am to 6pm</p>
+            <p>+1(555) 123-4567</p>
+        </div>
+        <div class="ui">
+            <img src="images/touch3.PNG">
+            <p><b>Live Chat</b></p>
+            <p>Get instant support</p>
+            <p>Average response:2 minutes</p>
+        </div>
+    </section>
+    <!--Send us a message page-->
+    <h1 class="heading">Send Us A message</h1>
+    <p class="heading">Fill out the form below and we'll get back to you as soon as possible.</p>
+    <div class="form">
+        <div class="for">
+            <div class="f">
+                <label for="name">First Name:</label><br>
+                <input type="text">
+            </div>
+            <div class="f">
+                <label for="name">Last Name:</label><br>
+                <input type="text">
+            </div>
+        </div>
+        <div class="forum">
+            <label for="mail">E-Mail Address</label><br>
+            <input type="mail"><br><br>
+            <label for="mail">Message</label><br>
+            <input type="text"><br>
+            <button>Send Message</button>
+        </div>
+    </div>
+    <!--frequently asked question-->
+    <section class="asked">
+    <h1 class="heading">Frequently Asked Question</h1>
+    <p class="heading">Quick answers to common questions</p>
+    <h3>What are our suppor hours?</h3>
+    <h3>How quickly will i get a response?</h3>
+    <h3>Do you offer phone support?</h3>
+    <h3>Can i schedule a demo or consultation?</h3>
+    <h3>Where is your company located?</h3>
+    </section>
+    <h1 class="heading">Still have questions?</h1>
+    <button class="but">Visit help canter</button>
+    <!--Last page -->
+    <section class="last">
+        <div class="lastpage">
+            <div class="onerow">
+                <h1>Theme MArket</h1>
+                <p>All items</p>
+                <p>Wordpress themes</p>
+                <p>HTML Templates</p>
+                <p>UI Templates</p>
+                <p>Plugins</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Company</u></h3>
+                <p>About</p>
+                <p>Career</p>
+                <p>Contact</p>
+                <p>Press</p>
+                <p>Blog</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Support</u></h3>
+                <p>Help center</p>
+                <p>Documentation</p>
+                <p>Forums</p>
+                <p>Contact support</p>
+            </div>
+            <div class="onerow">
+                <h3><u>Legal</u></h3>
+                <p>Terms of service</p>
+                <p>Privacy Policy</p>
+                <p>Licence agreement</p><br>
+                <img src="images/icons.PNG">
+            </div>
+            </div>
+            <hr>
+            <div class="footer">
+                <p>@ 2025 Themes market | All </p>
+            </div>
+    </section>
+    
+
+</body>
+
+</html>
